@@ -112,16 +112,8 @@ retail-sales-tableau-dashboard/
     ├── state-profit-distribution.png
     ├── city-sales-profit.png
     ├── state-city-sales.png
-    └── monthly-sales-profit.png
-```
-
-## How to Explore the Project
-
-1. Download the packaged Tableau workbook: [retail-sales-dashboard.twbx](retail-sales-dashboard.twbx).
-2. Open it in a compatible version of Tableau Desktop or Tableau Reader.
-3. Explore the scorecard and the Tableau Story.
-4. Use available filters and parameters to examine performance across different segments.
-
+    └── monthly-sales-profit.png 
+    
 ## Tools
 
 - Tableau
